@@ -1,0 +1,27 @@
+== T01: data/practice-data.csv
+accepted=24 errors=0
+written output/shipments-validated.csv
+exit=0
+== T02: data/synthetic-missing.csv
+error: line 2: weight is missing
+accepted=0 errors=1
+exit=1
+== T03: data/synthetic-over-capacity.csv
+error: line 2: weight exceeds vehicle_capacity
+accepted=0 errors=1
+exit=1
+PASS normal row | accepted=1 error=""
+PASS windows line ending | accepted=1 error=""
+PASS weight equals capacity | accepted=1 error=""
+PASS empty file | accepted=0 error="input is empty"
+PASS header only | accepted=0 error="no data rows"
+PASS missing weight | accepted=0 error="line 2: weight is missing"
+PASS over capacity | accepted=0 error="line 2: weight exceeds vehicle_capacity"
+PASS zero weight | accepted=0 error="line 2: weight must be > 0"
+PASS negative capacity | accepted=0 error="line 2: vehicle_capacity must be > 0"
+PASS decimal weight | accepted=0 error="line 2: weight is not a whole number: '6.5'"
+PASS unknown zone | accepted=0 error="line 2: unknown zone 'Z'"
+PASS unknown priority | accepted=0 error="line 2: unknown priority 'urgent'"
+PASS duplicate id | accepted=1 error="line 3: duplicate shipment_id S1"
+PASS too few fields | accepted=0 error="line 2: expected 5 fields"
+failures=0

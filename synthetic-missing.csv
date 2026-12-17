@@ -1,0 +1,2 @@
+shipment_id,zone,weight,priority,vehicle_capacity
+SYNTH-0001,A,,low,50

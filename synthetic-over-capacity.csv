@@ -1,0 +1,2 @@
+shipment_id,zone,weight,priority,vehicle_capacity
+SYNTH-0002,B,60,high,50
